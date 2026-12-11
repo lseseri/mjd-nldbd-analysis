@@ -5,12 +5,12 @@ This repository contains the statistical analysis and prediction artifacts for o
 ## Repository Contents
 
 * **`MJD_analysis.ipynb`** — Main analysis notebook covering reconstructed energy spectra, classification threshold evaluation, energy peak calibration and $\text{NLDBD}$ signal PDF modeling ($2039\,\text{keV}$), component template fitting, Frequentist profile likelihood and Bayesian MCMC upper limits, and background-only Monte Carlo sensitivity studies.
+* **`DSC291_Midterm_Project.ipynb`** - Waveform classification and energy reconstruction notebook producing predictions used in `MJD_analysis.ipynb`.  
 * **`DSC291_Final_Project.md`** — Project notes/documentation for the final project.
 * **`final_cohort_indices.npz`** — Saved index arrays defining the event cohorts (`A`, `B`, `C`, and `Target`) used in the statistical analysis.
 * **`final_project_predictions.npy`** — Combined prediction array (`(2, N)` format: row 0 classification scores, row 1 reconstructed energies in $\text{keV}$).
 * **`final_project_predictions_cla.npy`** — Best classification score predictions array.
 * **`final_project_predictions_reg.npy`** — Best reconstructed energy ($\text{keV}$) predictions array.
-* **`DSC291_Midterm_Project.ipynb`** - Waveform classification and energy reconstruction notebook producing predictions used in `MJD_analysis.ipynb`.  
 
 ## Pipeline Overview
 

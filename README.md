@@ -10,6 +10,7 @@ This repository contains the statistical analysis and prediction artifacts for o
 * **`final_project_predictions.npy`** — Combined prediction array (`(2, N)` format: row 0 classification scores, row 1 reconstructed energies in $\text{keV}$).
 * **`final_project_predictions_cla.npy`** — Best classification score predictions array.
 * **`final_project_predictions_reg.npy`** — Best reconstructed energy ($\text{keV}$) predictions array.
+* **`DSC291_Midterm_Project.ipynb`** - Waveform classification and energy reconstruction notebook producing predictions used in `MJD_analysis.ipynb`.  
 
 ## Pipeline Overview
 
